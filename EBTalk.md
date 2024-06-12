@@ -1,1 +1,0 @@
-![image](https://github.com/pknu-java-ebtalk/ebtalk-backend-pjt/assets/158116933/a5b3888e-a054-4b9e-834c-3f6e8cf5464f)
